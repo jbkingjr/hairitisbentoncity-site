@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Dark styles apply only with an explicit .dark ancestor, never via prefers-color-scheme. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: #faefe9;
   --foreground: #121212;
@@ -32,6 +35,7 @@
 }
 
 html {
+  color-scheme: light;
   scroll-behavior: smooth;
   scroll-padding-top: 5.5rem;
   overflow-x: clip;

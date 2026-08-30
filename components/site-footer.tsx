@@ -6,11 +6,11 @@ export function SiteFooter() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-border bg-foreground text-primary-foreground">
+    <footer className="border-t border-border bg-surface-muted text-foreground">
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-8 sm:px-6 md:flex-row md:items-start md:justify-between">
         <div className="space-y-2 text-sm">
           <Image
-            src="/brand/hair-it-is-logo-ivory.png"
+            src="/brand/hair-it-is-logo-transparent.png"
             alt="Hair It Is"
             width={1774}
             height={887}
@@ -19,12 +19,12 @@ export function SiteFooter() {
           <p>
             <a
               href={salon.phoneHref}
-              className="text-primary-foreground/85 transition-colors hover:text-primary-foreground"
+              className="text-primary transition-colors hover:text-primary-hover"
             >
               {salon.phoneDisplay}
             </a>
           </p>
-          <p className="text-primary-foreground/75">{salon.addressLocality}</p>
+          <p className="text-muted-foreground">{salon.addressLocality}</p>
         </div>
 
         <nav aria-label="Footer">
@@ -33,7 +33,7 @@ export function SiteFooter() {
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="text-primary-foreground/85 transition-colors hover:text-primary-foreground"
+                  className="text-foreground transition-colors hover:text-primary"
                 >
                   {item.label}
                 </Link>
@@ -42,8 +42,8 @@ export function SiteFooter() {
           </ul>
         </nav>
       </div>
-      <div className="border-t border-white/10">
-        <p className="mx-auto max-w-6xl px-4 py-4 text-xs text-primary-foreground/65 sm:px-6">
+      <div className="border-t border-border">
+        <p className="mx-auto max-w-6xl px-4 py-4 text-xs text-muted-foreground sm:px-6">
           © {year} {salon.name}
         </p>
       </div>
