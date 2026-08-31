@@ -14,7 +14,7 @@ function BrandCells({ clone = false }: { clone?: boolean }) {
           key={`${clone ? "clone-" : ""}${brand.file}`}
           className="brand-marquee-cell flex h-48 w-[100cqi] shrink-0 items-center justify-center px-3 py-4 sm:h-56 sm:w-[50cqi] lg:w-[calc(100cqi/3)]"
         >
-          <div className="flex h-full w-full items-center justify-center overflow-hidden rounded-sm border border-border bg-surface px-5 py-5">
+          <div className="brand-cell-surface flex h-full w-full items-center justify-center overflow-hidden rounded-sm border px-5 py-5">
             <div
               className="flex items-center justify-center"
               style={{

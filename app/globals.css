@@ -1,9 +1,8 @@
 @import "tailwindcss";
 
-/* Dark styles apply only with an explicit .dark ancestor, never via prefers-color-scheme. */
-@custom-variant dark (&:where(.dark, .dark *));
-
 :root {
+  color-scheme: light dark;
+
   --background: #faefe9;
   --foreground: #121212;
 
@@ -17,6 +16,28 @@
   --muted-foreground: #675a55;
   --border: #d9c9c1;
   --focus-ring: #b2081b;
+
+  --brand-cell: #fffdfc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1a1413;
+    --foreground: #faefe9;
+
+    --surface: #241c1a;
+    --surface-muted: #2e1e20;
+
+    --primary: #e86b74;
+    --primary-hover: #f08a92;
+    --primary-foreground: #1a1413;
+
+    --muted-foreground: #c9b6af;
+    --border: #6e5a54;
+    --focus-ring: #e86b74;
+
+    --brand-cell: #fffdfc;
+  }
 }
 
 @theme inline {
@@ -35,7 +56,7 @@
 }
 
 html {
-  color-scheme: light;
+  color-scheme: light dark;
   scroll-behavior: smooth;
   scroll-padding-top: 5.5rem;
   overflow-x: clip;
@@ -50,6 +71,12 @@ body {
 :focus-visible {
   outline: 2px solid var(--focus-ring);
   outline-offset: 3px;
+}
+
+.brand-cell-surface {
+  background: var(--brand-cell);
+  border-color: var(--border);
+  forced-color-adjust: none;
 }
 
 .brand-marquee-track {

@@ -16,7 +16,7 @@ const newsreader = Newsreader({
 });
 
 export const viewport: Viewport = {
-  colorScheme: "light",
+  colorScheme: "light dark",
 };
 
 export const metadata: Metadata = {
@@ -26,6 +26,24 @@ export const metadata: Metadata = {
   },
   description:
     "Hair It Is Salon in Benton City, Washington. Call (509) 588-6416. 610 9th St, Benton City, WA 99320.",
+  icons: {
+    icon: [
+      {
+        url: "/brand/hair-it-is-icon-transparent.png",
+        media: "(prefers-color-scheme: light)",
+        type: "image/png",
+      },
+      {
+        url: "/brand/hair-it-is-icon-on-dark.png",
+        media: "(prefers-color-scheme: dark)",
+        type: "image/png",
+      },
+      {
+        url: "/brand/hair-it-is-icon-transparent.png",
+        type: "image/png",
+      },
+    ],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

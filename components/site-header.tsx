@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useId, useState } from "react";
+import { BrandLogo } from "@/components/brand-logo";
 import { navigation } from "@/lib/site";
 
 function navClassName(active: boolean, compact: boolean) {
@@ -28,14 +28,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <Link href="/" className="shrink-0 rounded-sm">
-          <Image
-            src="/brand/hair-it-is-logo-transparent.png"
-            alt="Hair It Is home"
-            width={1774}
-            height={887}
-            priority
-            className="h-11 w-auto sm:h-12"
-          />
+          <BrandLogo variant="header" alt="Hair It Is home" priority />
         </Link>
 
         <nav aria-label="Primary" className="hidden md:block">
