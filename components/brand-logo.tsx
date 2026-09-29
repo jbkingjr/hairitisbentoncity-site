@@ -21,13 +21,13 @@ export function BrandLogo({
     >
       <source
         media="(prefers-color-scheme: dark)"
-        srcSet="/brand/hair-it-is-logo-on-dark.png"
+        srcSet="/brand/hair-it-is-logo-transparent-on-dark.png"
       />
       <img
         src="/brand/hair-it-is-logo-transparent.png"
         alt={alt}
-        width={1774}
-        height={887}
+        width={2172}
+        height={724}
         decoding={priority ? "sync" : "async"}
         fetchPriority={priority ? "high" : "auto"}
         className={`${sizeClass[variant]} block max-w-full`}

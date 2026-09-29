@@ -34,7 +34,7 @@ export const metadata: Metadata = {
         type: "image/png",
       },
       {
-        url: "/brand/hair-it-is-icon-on-dark.png",
+        url: "/brand/hair-it-is-icon-transparent-on-dark.png",
         media: "(prefers-color-scheme: dark)",
         type: "image/png",
       },
