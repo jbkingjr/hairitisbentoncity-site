@@ -43,6 +43,10 @@ export const metadata: Metadata = {
         type: "image/png",
       },
     ],
+    shortcut: {
+      url: "/brand/hair-it-is-icon-transparent.png",
+      type: "image/png",
+    },
   },
 };
 
