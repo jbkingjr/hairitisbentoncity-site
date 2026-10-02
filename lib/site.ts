@@ -162,58 +162,6 @@ export const productBrands = [
   display: BrandDisplay;
 }>;
 
-export const serviceCategories = [
-  {
-    id: "haircuts",
-    name: "Haircuts",
-    summary:
-      "Precision cuts shaped to your hair, face, and everyday routine. Final menu to be confirmed by the salon.",
-  },
-  {
-    id: "color",
-    name: "Color",
-    summary:
-      "Custom color services, from a refined all-over shade to a subtle refresh. Preliminary category for review.",
-  },
-  {
-    id: "highlights",
-    name: "Highlights",
-    summary:
-      "Dimensional highlighting to add warmth, brightness, or contrast. Details will be refined with the team.",
-  },
-  {
-    id: "styling",
-    name: "Styling",
-    summary:
-      "Blowouts and occasion styling for a polished finish. Service list is a starting point for salon review.",
-  },
-  {
-    id: "treatments",
-    name: "Treatments",
-    summary:
-      "Repair and care treatments using professional products. Specific offerings to be confirmed.",
-  },
-] as const;
-
-export type ServiceCategoryId = (typeof serviceCategories)[number]["id"];
-
-export type Stylist = {
-  id: string;
-  name: string;
-};
-
-export type ServiceMatrixEntry = {
-  stylistId: string;
-  serviceId: ServiceCategoryId;
-  basePrice: string;
-};
-
-/** Populated after the salon supplies stylists and base prices. */
-export const stylists: readonly Stylist[] = [];
-
-/** Populated after the salon supplies stylist-by-service pricing. */
-export const serviceMatrix: readonly ServiceMatrixEntry[] = [];
-
 export type Review = {
   id: string;
   quote: string;

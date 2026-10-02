@@ -42,3 +42,6 @@ next-env.d.ts
 
 # archived brand assets (local only)
 /public/brand/outdated/
+
+# local source material only
+/data-import/

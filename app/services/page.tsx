@@ -5,7 +5,7 @@ import { ServiceGuide } from "@/components/service-guide";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Preliminary service categories at Hair It Is Salon in Benton City. A stylist-by-service pricing guide will be added after the salon supplies it.",
+    "Hair, color, spa, and massage services at Hair It Is Salon in Benton City. Browse by stylist or service.",
 };
 
 export default function ServicesPage() {
